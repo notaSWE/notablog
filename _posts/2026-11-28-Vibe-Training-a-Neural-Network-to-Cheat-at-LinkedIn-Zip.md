@@ -127,7 +127,7 @@ After considerable trial and error I was able to achieve 7x7 solves on unseen pu
 3. Least-Sure Backtracking Search: when the agent gets stuck, it rewinds to the decision where the network was least confident and tries the next-best move
 4. Strict Sound Pruning at Inference: prevents the agent from leaving dead ends except for the final number of the puzzle, and prevents "walling off" the next required number
 
-At this point it also became obvious that my visual representation of solves wasn't the best, so I added a fresh coat of paint to demonstrate how much better the Turtle Agent became at solving unseen puzzles up to 8x8 at an impressive 95% success rate:
+With the modified config I started an 8,000,000 step training, putting my GPU to work for a day and a half and yielding the best results of the entire project.  At this point it also became obvious that my visual representation of solves wasn't the best, so I added a fresh coat of paint to demonstrate how much better the Turtle Agent became at solving unseen puzzles.  Achieving a success rate of over 90% was an amazing feeling - the culmination of the project as follows:
 
 <video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_final_demo.mp4" type="video/mp4">
