@@ -32,7 +32,7 @@ A bit more about the CellView prefab:
 
 Code is commodity at this point so let's just say my scripts were all handled easily by Cursor + Opus 4.5.  Yes, I am aware that dates this project back a year so let's just say there were some hurdles to overcome...anyway, here is a video of the solvable state of the game before moving on to the machine learning component:
 
-<video controls muted playsinline preload="metadata" style="max-width:100%; height:auto;">
+<video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_zip_demo.mp4" type="video/mp4">
   Sorry, your browser doesn’t support embedded videos.
 </video>
@@ -71,7 +71,7 @@ The names are self explanatory, although the configuration itself is quite flawe
 
 Anyway, I began training on a very simple 3x3 puzzle over approximately 100,000 steps.  This resulted in a pretty dumb model that could be used in inference to occasionally solve 3x3 puzzles; poor visual demonstration below (see the console for solves):
 
-<video controls muted playsinline preload="metadata" style="max-width:100%; height:auto;">
+<video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_3x3_inference.mp4" type="video/mp4">
   Sorry, your browser doesn’t support embedded videos.
 </video>
@@ -84,7 +84,7 @@ After the 3x3 training, I added 4x4 and eventually 5x5 puzzles as well.  Using M
 
 Unfortunately, tons of trial and error still resulted in a barely-solving 4x4 Turtle Agent.  Eventually I got frustrated and gave up, but at least I got a video of a few 4x4 solves during training:
 
-<video controls muted playsinline preload="metadata" style="max-width:100%; height:auto;">
+<video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_4x4_training.mp4" type="video/mp4">
   Sorry, your browser doesn’t support embedded videos.
 </video>
@@ -113,7 +113,7 @@ I also added some logic that would end the training episode as soon as the puzzl
 - rewardNoOpWhenAble: -0.01
 - rewardStepPenalty: -0.001
 
-<video controls muted playsinline preload="metadata" style="max-width:100%; height:auto;">
+<video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_7x7_testing.mp4" type="video/mp4">
   Sorry, your browser doesn’t support embedded videos.
 </video>
@@ -129,7 +129,7 @@ After considerable trial and error I was able to achieve 7x7 solves on unseen pu
 
 At this point it also became obvious that my visual representation of solves wasn't the best, so I added a fresh coat of paint to demonstrate how much better the Turtle Agent became at solving unseen puzzles up to 8x8 at an impressive 95% success rate:
 
-<video controls muted playsinline preload="metadata" style="max-width:100%; height:auto;">
+<video controls muted playsinline preload="metadata" style="display:block; max-width:100%; height:auto; margin-bottom:24px;">
   <source src="{{ site.baseurl }}/docs/assets/2026_11_28_final_demo.mp4" type="video/mp4">
   Sorry, your browser doesn’t support embedded videos.
 </video>
