@@ -9,3 +9,4 @@ github:
 url: "https://notaswe.github.io"
 baseurl: "/notablog"
 future: true
+timezone: UTC
